@@ -20,7 +20,7 @@ Observation: LLMs do not reliably recognize their own outputs — even large mod
 ## Setup
 
 ```bash
-git clone https://github.com/vqlentinn/llm-self-recognition
+git clone https://github.com/valentinproux/llm-self-recognition
 cd llm-self-recognition
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
